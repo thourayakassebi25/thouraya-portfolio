@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Portfolio de Thouraya Kassebi, étudiante en génie logiciel et systèmes d'information. Développement logiciel, applications web et mobiles, microservices et bases de données.">
+  <title>Thouraya Kassebi — Portfolio</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#16243a;--text:#edf3fb;--muted:#a9b8cb;--accent:#73e0c1;--accent2:#a5b4fc;--line:#26364d;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b3150 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit} .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#0b1220eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.04em;text-decoration:none}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:24px;align-items:center}.navlinks a{text-decoration:none;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:var(--accent)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:10px}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.5fr .8fr;gap:60px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,6vw,5.1rem);line-height:1.03;letter-spacing:-.055em;margin:15px 0 22px}
+    h1 span{color:var(--accent)} .lead{font-size:1.13rem;color:var(--muted);max-width:690px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;text-decoration:none;font-weight:750;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:var(--accent);color:#082019;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .profile-card{padding:28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#1b2b43,#101a2a);box-shadow:0 24px 70px #0004}
+    .monogram{width:82px;height:82px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#101827;font-size:1.8rem;font-weight:900;margin-bottom:22px}
+    .profile-card h2{font-size:1.25rem;margin:0 0 6px}.profile-card p{color:var(--muted);margin:0}
+    .quick{display:grid;gap:13px;margin-top:24px}.quick div{display:flex;gap:10px;color:var(--muted);font-size:.94rem}.quick b{color:var(--text);min-width:76px}
+    section{padding:70px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:30px}
+    .kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:800}
+    h2.section-title{font-size:clamp(1.8rem,4vw,2.65rem);letter-spacing:-.035em;line-height:1.15;margin:8px 0}
+    .intro{color:var(--muted);max-width:700px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+    .card h3{font-size:1.12rem;margin:0 0 10px}.card p{color:var(--muted);margin:0}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+    .number{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.1em}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .tag{font-size:.78rem;color:#c9d8e9;background:var(--panel2);border:1px solid #2b405d;padding:5px 9px;border-radius:99px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .skill-card h3{color:var(--accent);font-size:1rem;margin:0 0 12px}.skill-card p{margin:0;color:var(--muted)}
+    .timeline{display:grid;gap:14px}.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .timeline-item:last-child{border:0}.date{color:var(--accent);font-weight:750}.timeline-item h3{margin:0 0 4px;font-size:1.05rem}.timeline-item p{margin:0;color:var(--muted)}
+    .extras{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .contact{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}.contact a{color:var(--accent);text-decoration:none}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:70px 0 55px;gap:30px}.grid,.skills,.extras{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 22px;background:#0b1220;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.timeline-item{grid-template-columns:1fr;gap:4px}section{padding:55px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Navigation principale">
+    <a class="brand" href="#accueil">THOURAYA<span>.</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <div class="navlinks" id="navlinks">
+      <a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <div class="wrap hero" id="accueil">
+    <div>
+      <div class="eyebrow">Portfolio · Génie logiciel & systèmes d'information</div>
+      <h1>Bonjour, je suis<br><span>Thouraya Kassebi.</span></h1>
+      <p class="lead">Étudiante en 3e année de génie logiciel et systèmes informatiques à la Faculté des Sciences de Monastir. Je m'intéresse au développement logiciel, aux applications web et mobiles, aux architectures microservices et aux bases de données.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projets">Découvrir mes projets</a>
+        <a class="btn" href="CV_KASSEBI_THOURAYA.pdf" target="_blank" rel="noopener">Consulter mon CV ↗</a>
+      </div>
+    </div>
+    <aside class="profile-card" aria-label="Informations de contact">
+      <div class="monogram" aria-hidden="true">TK</div>
+      <h2>Thouraya Kassebi</h2>
+      <p>Développement logiciel · Étudiante</p>
+      <div class="quick">
+        <div><b>Localisation</b><span>Kairouan, Tunisie</span></div>
+        <div><b>Email</b><a href="mailto:thourayakassebi0@gmail.com">thourayakassebi0@gmail.com</a></div>
+        <div><b>Téléphone</b><a href="tel:+21629223283">+216 29 223 283</a></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="apropos">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">À propos</div><h2 class="section-title">Construire des solutions utiles, fiables et bien pensées.</h2></div>
+      <p class="intro">Mon parcours m'a permis de travailler sur des projets variés : plateformes distribuées, application Android, commerce en ligne et outils de gestion web. Je recherche un stage de fin d'études afin de mettre mes connaissances en pratique et de progresser au sein d'une équipe professionnelle.</p>
+    </div>
+  </section>
+
+  <section id="projets">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Sélection de projets</div><h2 class="section-title">Ce que j'ai développé</h2><p class="intro">Projets présentés à partir des expériences décrites dans mon CV.</p></div>
+      <div class="grid">
+        <article class="card">
+          <div class="project-top"><span class="number">01 / MICROSERVICES</span></div>
+          <h3>Plateforme de location de voitures</h3>
+          <p>Conception d'une plateforme basée sur une architecture microservices pour la gestion et la surveillance des véhicules. Développement des services Fleet et Telemetry : suivi, détection d'anomalies et alertes. Mise en place de mécanismes de tolérance aux pannes et conteneurisation.</p>
+          <div class="tags"><span class="tag">REST</span><span class="tag">gRPC</span><span class="tag">SOAP</span><span class="tag">Docker Compose</span><span class="tag">Retry / Circuit Breaker</span></div>
+        </article>
+        <article class="card">
+          <div class="project-top"><span class="number">02 / MOBILE</span></div>
+          <h3>ReZervi — Mise en relation avec des professionnels</h3>
+          <p>Application Android native permettant de rechercher des professionnels de proximité par localisation et catégorie. Gestion des établissements, prestations, tarifs, horaires et congés, avec géolocalisation et cartes interactives.</p>
+          <div class="tags"><span class="tag">Android</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Géolocalisation</span></div>
+        </article>
+        <article class="card">
+          <div class="project-top"><span class="number">03 / E-COMMERCE</span></div>
+          <h3>ShopFlow — Boutique en ligne</h3>
+          <p>Conception d'une architecture e-commerce pour les clients, vendeurs et administrateurs. Développement d'API REST pour les produits, catégories, utilisateurs, paniers et commandes, ainsi que des fonctionnalités de catalogue, stocks et promotions.</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">JPA</span><span class="tag">Spring Security</span><span class="tag">JWT</span><span class="tag">API REST</span></div>
+        </article>
+        <article class="card">
+          <div class="project-top"><span class="number">04 / FRONTEND</span></div>
+          <h3>Site web de gestion des clubs en ligne</h3>
+          <p>Participation à la conception et au développement d'une plateforme web dédiée aux clubs universitaires. Réalisation d'interfaces et de composants frontend pour présenter les informations et faciliter l'accès aux fonctionnalités des clubs.</p>
+          <div class="tags"><span class="tag">Frontend</span><span class="tag">Interfaces utilisateur</span><span class="tag">UX</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Compétences</div><h2 class="section-title">Outils & technologies</h2></div>
+      <div class="skills">
+        <article class="card skill-card"><h3>Développement</h3><p>C#, .NET, Java, PHP, Laravel, Angular, React.js, Android, API REST</p></article>
+        <article class="card skill-card"><h3>Bases de données</h3><p>Oracle, PostgreSQL, MySQL, SQLite, MongoDB, Firebase, Supabase</p></article>
+        <article class="card skill-card"><h3>Outils & environnements</h3><p>Linux, Docker, Kubernetes, AWS, OpenAI, Claude</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Formation & parcours</div><h2 class="section-title">Mon parcours</h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><div class="date">En cours</div><div><h3>Licence en génie logiciel et systèmes d'information</h3><p>Faculté des Sciences de Monastir</p></div></div>
+        <div class="timeline-item"><div class="date">Juin 2024</div><div><h3>Cycle préparatoire — filière MP</h3><p>ISSAT de Mahdia</p></div></div>
+        <div class="timeline-item"><div class="date">2022</div><div><h3>Baccalauréat — section Sciences expérimentales</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plus">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">En complément</div><h2 class="section-title">Certifications, langues & engagement</h2></div>
+      <div class="extras">
+        <article class="card"><h3>Certifications</h3><p>Fundamentals of Deep Learning — NVIDIA<br>Threads of Entrepreneurship — MentorArabia<br>Introduction to Amazon EC2 — AWS Training & Certification</p></article>
+        <article class="card"><h3>Langues</h3><p>Arabe : langue maternelle<br>Anglais : niveau intermédiaire<br>Français : niveau intermédiaire</p></article>
+        <article class="card"><h3>Association</h3><p>Membre de IEEE FSM Student Branch</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="kicker">Contact</div><h2 class="section-title">Parlons de votre prochain projet.</h2>
+      <p class="intro">Je suis à la recherche d'un stage de fin d'études. N'hésitez pas à me contacter pour échanger.</p>
+      <div class="contact">
+        <a href="mailto:thourayakassebi0@gmail.com">thourayakassebi0@gmail.com</a>
+        <a href="tel:+21629223283">+216 29 223 283</a>
+      </div>
+      <div class="actions"><a class="btn primary" href="mailto:thourayakassebi0@gmail.com?subject=Opportunit%C3%A9%20de%20stage">Me contacter par email</a><a class="btn" href="CV_KASSEBI_THOURAYA.pdf" target="_blank" rel="noopener">Télécharger mon CV</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Thouraya Kassebi · Portfolio personnel</div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
